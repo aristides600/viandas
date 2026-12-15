@@ -61,7 +61,8 @@ require_once 'api/autenticacion_abierta.php';
     <div id="app" class="login-container">
         <div class="login-form">
             <a class="navbar-brand" href="#">
-                <img src="./img/Logo.png" alt="Logo" width="50" height="40" class="d-inline-block align-text-top">
+                <img src="./img/logo.png" alt="Logo" width="50" height="40" class="d-inline-block align-text-top">
+                
             </a>
             <h3>Sistema de Dietas</h3>
             <form @submit.prevent="login" class="text-center">

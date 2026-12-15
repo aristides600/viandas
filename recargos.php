@@ -73,7 +73,7 @@
                         <th>Comida</th>
                         <th>Observacion</th>
                         <th>Cantidad</th>
-                        <th>Control</th>
+                        <!-- <th>Control</th> -->
                         <th>Acciones</th>
                     </tr>
                 </thead>
@@ -91,10 +91,10 @@
                             <input type="number" class="form-control form-control-sm" :value="item.cantidad"
                                 @change="actualizarCantidad(item.id, $event.target.value)">
                         </td>
-                        <td>
+                        <!-- <td>
                             <input type="checkbox" :checked="item.controlado == 1" @change="actualizarControlado(item)">
 
-                        </td>
+                        </td> -->
 
                         <td>
                             <button class="btn btn-warning btn-sm me-2" @click="editarRecargo(item)">

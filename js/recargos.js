@@ -277,7 +277,7 @@ const app = Vue.createApp({
           currentY += lineHeight + 2; // Aumento el espacio antes del sector
     
           // Sector centrado y enmarcado
-          doc.setFontSize(20);
+          doc.setFontSize(18);
           doc.setFont('helvetica', 'bold');
           const sectorTexto = `${recargo.sector}`;
           const sectorWidth = doc.getTextWidth(sectorTexto);

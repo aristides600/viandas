@@ -215,6 +215,10 @@ $apellido = isset($_SESSION['apellido']) ? $_SESSION['apellido'] : '';
                         <!-- <li class="nav-item"><a class="nav-link" href="usuarios.php">Usuarios</a></li> -->
                         <?php if (tienePermiso($user_id, 'usuarios')) : ?>
                             <li class="nav-item"><a class="nav-link" href="usuarios.php">Usuarios</a></li>
+<<<<<<< HEAD
+=======
+                            <li class="nav-item"><a class="nav-link" href="backup.php">Backup</a></li>
+>>>>>>> d62bb61 (SISTEMA EN PRODUCCION SIN BANDEJAS)
                         <?php endif; ?>
                     </ul>
 
@@ -273,6 +277,15 @@ $apellido = isset($_SESSION['apellido']) ? $_SESSION['apellido'] : '';
                         <a href="totales.php" class="btn btn-primary">Ir a Pizarrón</a>
                     </div>
                 </div>
+                <?php if (tienePermiso($user_id, 'usuarios')) : ?>
+                <div class="card">
+                    <div class="card-header"><i class="bi bi-database-down"></i> Backup</div>
+                    <div class="card-body">
+                        <a href="backup.php" class="btn btn-primary">Ir a Backup</a>
+                    </div>
+                </div>
+                <?php endif; ?>
+
 
 
             </div>
