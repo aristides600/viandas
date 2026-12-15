@@ -215,10 +215,10 @@ $apellido = isset($_SESSION['apellido']) ? $_SESSION['apellido'] : '';
                         <!-- <li class="nav-item"><a class="nav-link" href="usuarios.php">Usuarios</a></li> -->
                         <?php if (tienePermiso($user_id, 'usuarios')) : ?>
                             <li class="nav-item"><a class="nav-link" href="usuarios.php">Usuarios</a></li>
-<<<<<<< HEAD
-=======
+
+
                             <li class="nav-item"><a class="nav-link" href="backup.php">Backup</a></li>
->>>>>>> d62bb61 (SISTEMA EN PRODUCCION SIN BANDEJAS)
+
                         <?php endif; ?>
                     </ul>
 

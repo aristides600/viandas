@@ -1,15 +1,9 @@
 <?php
-<<<<<<< HEAD
 $servername = "localhost";  // o 127.0.0.1 si localhost da problemas
 $username = "root";         // usuario por defecto en XAMPP
 $password = "";             // contraseña vacía por defecto en XAMPP
 $database = "dieta";       // nombre de la base de datos
-=======
-$servername = "db";
-$username = "tito_user";
-$password = "tito_password_here";
-$database = "dieta";
->>>>>>> d62bb61 (SISTEMA EN PRODUCCION SIN BANDEJAS)
+
 
 try {
     // Crear conexión PDO
